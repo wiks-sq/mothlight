@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="playgama-bridge.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="description" content="Mothlight: a one-tap browser game. Swing from lantern to lantern through the dark. Free, no install, works on phone and desktop."><meta property="og:title" content="Mothlight: Lantern Leap"><meta property="og:description" content="One-tap lantern-swinging game. Free in your browser."><meta property="og:url" content="https://mothlight.marginnotes.me/"><title>Mothlight: Lantern Leap</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud"><div id="score">0</div><div id="chapter"></div></div>
+<button id="mute" class="icon" aria-label="Sound"></button>
+<section id="title" class="screen">
+  <h1>Mothlight</h1>
+  <p class="sub" data-t="sub"></p>
+  <div class="space"></div>
+  <button class="primary" id="play" data-t="play"></button>
+  <p class="best"><span data-t="best"></span> <b class="bestv">0</b></p>
+</section>
+<section id="over" class="screen" hidden>
+  <p class="kicker" data-t="out"></p>
+  <div id="final">0</div>
+  <p class="best"><span data-t="best"></span> <b class="bestv">0</b></p>
+  <div class="space"></div>
+  <button class="primary" id="revive" data-t="relight" hidden></button>
+  <button class="ghost" id="again" data-t="again"></button>
+</section>
+<script defer src="https://stats.marginnotes.me/script.js" data-website-id="4b1b42db-5646-4b11-96a0-f82ed522b617"></script>
+<script src="game.js"></script>
+<a href="https://buymeacoffee.com/wikssq" target="_blank" rel="noopener" style="position:fixed;bottom:6px;left:8px;z-index:5;font:12px sans-serif;color:#8d86a8;opacity:.7;text-decoration:none">Buy me a coffee</a>
+</body>
+</html>
